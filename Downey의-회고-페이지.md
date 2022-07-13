@@ -20,3 +20,9 @@
 - 멘토의 추천 : 
   - 많은 것을 보여주는 것도 방향이지만, 기본에 충실한 방향도 좋다.
 
+# 2022 07 13
+- 더 알아볼 점. :
+  - UIControl.State.rawValue는 2진수방식으로 증가한다.-> 0 1 2 4 8 
+  - 하지만 shiftKey의 action 실행 후 , 각 키의 action을 실행 했을 때, sender.state의 rawValue는 5였다. 이를 통해 구현된 하드코딩으로 구현되었으므로, 수정 할 필요가 있다.
+
+- 오늘 한 일 : keyboardView 레이아웃,,,,
